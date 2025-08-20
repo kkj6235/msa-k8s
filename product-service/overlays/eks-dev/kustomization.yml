@@ -1,0 +1,8 @@
+resources:
+  - ../../base
+
+namespace: fbu-product-service
+
+patches:
+  - path: configmap.yml
+  - path: secret.yml
