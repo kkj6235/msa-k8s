@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: product-deploy
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: product
+  template:
+    metadata:
+      labels:
+        app: product
+    spec:
+      containers:
+        - name: product-deploy
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/product-service:b93ec676
+          ports:
+            - containerPort: 8083
+          envFrom:
+            - configMapRef:
+                name: product-config
+            - secretRef:
+                name: oliveyoung-secret
+

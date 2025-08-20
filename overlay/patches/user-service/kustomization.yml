@@ -1,0 +1,4 @@
+resources:
+ - user-deploy.yml
+ - user-service.yml
+

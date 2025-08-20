@@ -1,0 +1,4 @@
+resources:
+ - payment-deploy.yml
+ - payment-service.yml
+

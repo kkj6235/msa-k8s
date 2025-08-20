@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: user-deploy
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: user
+  template:
+    metadata:
+      labels:
+        app: user
+    spec:
+      containers:
+        - name: user-deploy
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/user-service:f445aa85
+          ports:
+            - containerPort: 8082
+          envFrom:
+            - configMapRef:
+                name: user-config
+            - secretRef:
+                name: oliveyoung-secret
+
