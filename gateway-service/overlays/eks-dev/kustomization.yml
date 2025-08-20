@@ -1,0 +1,9 @@
+resources:
+  - ../../base
+  - ingress.yml
+
+namespace: fbu-service
+
+patches:
+  - path: configmap.yml
+  - path: secret.yml
