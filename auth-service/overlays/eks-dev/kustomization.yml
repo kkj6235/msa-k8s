@@ -1,7 +1,8 @@
 resources:
-  - ../../base/
+  - ../../base
 
 namespace: fbu-auth-service
 
 patches:
   - path: configmap.yml
+  - path: secret.yml
