@@ -1,0 +1,4 @@
+resources:
+ - gateway-deploy.yml
+ - gateway-service.yml
+ - gateway-ingress.yml

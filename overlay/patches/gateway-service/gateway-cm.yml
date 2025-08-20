@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: gateway-config
+  namespace: default
+data:
+  SPRING_APPLICATION_NAME: gateway-service
+  SPRING_MAIN_WEB_APPLICATION_TYPE: reactive
+  SERVER_PORT: "8080"
+
+  LOGGING_LEVEL_ORG_SPRINGFRAMEWORK_CLOUD_GATEWAY: DEBUG
+
+  JWT_ACCESS_SECRET: iDGuH1gTPEAdwr644qWNs7AWwWSi6qiRoHbPbNqdDYgba3XRUZs7Mlw1krzkz0SF4qypIbBCmTqFKOsuNBW9hQ==
+
