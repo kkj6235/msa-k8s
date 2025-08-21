@@ -8,6 +8,6 @@ patches:
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 images:
-- name: ' 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service'
+- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service:ef3fa644
   newName: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service
   newTag: d50108c9
