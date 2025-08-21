@@ -15,5 +15,5 @@ data:
 
   SERVER_PORT: "8084"
 
-  USER_SERVICE_URL: http://user-service:8080
+  USER_SERVICE_URL: http://user-service:8082
   PRODUCT_SERVICE_URL: http://product-service:8083
