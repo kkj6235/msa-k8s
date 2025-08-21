@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: gateway-service                # ← 서비스명으로 변경
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: gateway-service             # ← 라벨도 서비스명과 맞춤
+  template:
+    metadata:
+      labels:
+        app: gateway-service
+    spec:
+      imagePullSecrets:
+        - name: ecr-secret         
+      containers:
+        - name: gateway-service        # ← 컨테이너 이름도 통일
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/gateway-service:cd0c7535
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: gateway-service-config
+            - secretRef:
+                name: gateway-service-secret
+          ports:
+            - containerPort: 8080
