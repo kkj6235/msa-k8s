@@ -1,0 +1,4 @@
+resources:
+ - auth-deploy.yml
+ - auth-service.yml
+ - auth-cm.yml

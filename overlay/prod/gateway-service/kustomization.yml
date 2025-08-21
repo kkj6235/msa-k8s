@@ -2,3 +2,5 @@ resources:
  - gateway-deploy.yml
  - gateway-service.yml
  - gateway-ingress.yml
+ - gateway-ingressclass.yml
+ - gateway-cm.yml

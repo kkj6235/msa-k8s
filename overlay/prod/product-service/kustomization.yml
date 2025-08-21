@@ -1,4 +1,4 @@
 resources:
  - product-deploy.yml
  - product-service.yml
-
+ - product-cm.yml

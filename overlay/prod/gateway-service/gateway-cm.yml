@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-  name: gateway-config
+  name: gateway-prod-config
   namespace: default
 data:
   SPRING_APPLICATION_NAME: gateway-service

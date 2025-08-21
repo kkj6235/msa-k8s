@@ -1,25 +1,25 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: payment-deploy
+  name: payment-prod-deploy
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: payment
+      app: payment-prod
   template:
     metadata:
       labels:
-        app: payment
+        app: payment-prod
     spec:
       containers:
-        - name: payment-deploy
+        - name: payment-prod-deploy
           image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/payment-service:caebf9e7
           ports:
             - containerPort: 8084
           envFrom:
             - configMapRef:
-                name: payment-config
+                name: payment-prod-config
             - secretRef:
                 name: oliveyoung-secret
 

@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-  name: payment-config
+  name: payment-prod-config
   namespace: default
 data:
   SPRING_APPLICATION_NAME: payment-service

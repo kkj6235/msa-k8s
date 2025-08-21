@@ -1,4 +1,4 @@
 resources:
  - user-deploy.yml
  - user-service.yml
-
+ - user-cm.yml

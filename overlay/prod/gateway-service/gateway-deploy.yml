@@ -1,16 +1,16 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: gateway-deploy
+  name: gateway-prod-deploy
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: gateway
+      app: gateway-prod
   template:
     metadata:
       labels:
-        app: gateway
+        app: gateway-prod
     spec:
       containers:
         - name: gateway-deploy
@@ -19,7 +19,7 @@ spec:
             - containerPort: 8080
           envFrom:
             - configMapRef:
-                name: gateway-config
+                name: gateway-prod-config
             - secretRef:
                 name: oliveyoung-secret
 
