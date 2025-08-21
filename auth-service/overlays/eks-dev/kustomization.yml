@@ -10,4 +10,4 @@ kind: Kustomization
 images:
 - name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service
   newName: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service
-  newTag: 29e1acd7
+  newTag: 943928d8
