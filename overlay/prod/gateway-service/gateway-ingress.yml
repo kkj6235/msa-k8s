@@ -16,37 +16,37 @@ spec:
         pathType: Prefix
         backend:
           service:
-            name: gateway-service
+            name: gateway-prod-service
             port:
-              number: 80
-      - path: /auth
+              number: 8080
+      - path: /api/v1/auth/*
         pathType: Prefix
         backend:
           service:
-            name: auth-service
+            name: auth-prod-service
             port:
-              number: 81
-      - path: /user
+              number: 8081
+      - path: /api/v1/users/*
         pathType: Prefix
         backend:
           service:
-            name: user-service
+            name: user-prod-service
             port:
-              number: 82
-      - path: /product
+              number: 8082
+      - path: /api/v1/products/*
         pathType: Prefix
         backend:
           service:
-            name: product-service
+            name: product-prod-service
             port:
-              number: 83
-      - path: /payment
+              number: 8083
+      - path: /api/v1/payments/*
         pathType: Prefix
         backend:
           service:
-            name: payment-service
+            name: payment-prod-service
             port:
-              number: 84
+              number: 8084
 
 
 

@@ -11,7 +11,7 @@ spec:
   #type: LoadBalancer
   ports:
   - name: http
-    port: 83
+    port: 8083
     targetPort: 8083
   selector:
     app: product-prod
