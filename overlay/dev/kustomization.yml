@@ -1,38 +1,38 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 
-namespace: default        
+namespace: dev 
 
 resources:
   - ../base
 
 patchesStrategicMerge:
   # auth
-  - patches/auth-service/auth-cm.yml
-  - patches/auth-service/auth-deploy.yml
-  - patches/auth-service/auth-service.yml
+  - auth-service/auth-cm.yml
+  - auth-service/auth-deploy.yml
+  - auth-service/auth-service.yml
 
   # user
-  - patches/user-service/user-cm.yml
-  - patches/user-service/user-deploy.yml
-  - patches/user-service/user-service.yml
+  - user-service/user-cm.yml
+  - user-service/user-deploy.yml
+  - user-service/user-service.yml
 
   # product
-  - patches/product-service/product-cm.yml
-  - patches/product-service/product-deploy.yml
-  - patches/product-service/product-service.yml
+  - product-service/product-cm.yml
+  - product-service/product-deploy.yml
+  - product-service/product-service.yml
 
   # payment
-  - patches/payment-service/payment-cm.yml
-  - patches/payment-service/payment-deploy.yml
-  - patches/payment-service/payment-service.yml
+  - payment-service/payment-cm.yml
+  - payment-service/payment-deploy.yml
+  - payment-service/payment-service.yml
 
   # gateway & ingress
-  - patches/gateway-service/gateway-cm.yml
-  - patches/gateway-service/gateway-deploy.yml
-  - patches/gateway-service/gateway-service.yml
-  - patches/gateway-service/gateway-ingressclass.yml
-  - patches/gateway-service/gateway-ingress.yml
+  - gateway-service/gateway-cm.yml
+  - gateway-service/gateway-deploy.yml
+  - gateway-service/gateway-service.yml
+  - gateway-service/gateway-ingressclass.yml
+  - gateway-service/gateway-ingress.yml
 
 # 서비스별 이미지 태그 지정 (반드시 Deployment에 적힌 image "name"과 매칭)
 images:

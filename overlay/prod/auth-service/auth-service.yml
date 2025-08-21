@@ -8,4 +8,11 @@ metadata:
    # service.beta.kubernetes.io/aws-load-balancer-nlb-target-type: ip
    # service.beta.kubernetes.io/aws-load-balancer-scheme: internet-facing
 spec:
+  #type: LoadBalancer
+  ports:
+  - name: http
+    port: 81
+    targetPort: 8081
+  selector:
+    app: auth
 

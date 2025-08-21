@@ -13,8 +13,13 @@ spec:
         app: gateway
     spec:
       containers:
-        - name: gateway-deploy	
+        - name: gateway-deploy
           image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/gateway-service:cd0c7535
           ports:
-            - containerPort: 8085
+            - containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: gateway-config
+            - secretRef:
+                name: oliveyoung-secret
 

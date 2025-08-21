@@ -17,4 +17,9 @@ spec:
           image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service:9b432f3f
           ports:
             - containerPort: 8081
+          envFrom:
+            - configMapRef:
+                name: auth-config
+            - secretRef:
+                name: oliveyoung-secret
 

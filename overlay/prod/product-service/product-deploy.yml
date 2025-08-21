@@ -17,4 +17,9 @@ spec:
           image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/product-service:b93ec676
           ports:
             - containerPort: 8083
+          envFrom:
+            - configMapRef:
+                name: product-config
+            - secretRef:
+                name: oliveyoung-secret
 
