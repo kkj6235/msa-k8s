@@ -5,12 +5,3 @@ namespace: fbu-dev
 
 patches:
 - path: configmap.yml
-apiVersion: kustomize.config.k8s.io/v1beta1
-kind: Kustomization
-images:
-- name: ' 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service'
-  newName: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service
-  newTag: 13ef4a4f
-- name: ' 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service:ef3fa644'
-  newName: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service
-  newTag: 6ba6c9ef
