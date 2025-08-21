@@ -5,4 +5,4 @@ namespace: fbu-dev
 
 patches:
   - path: configmap.yml
-  - path: secret.yml
+  # - path: secret.yml
