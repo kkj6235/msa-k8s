@@ -21,7 +21,5 @@ spec:
           envFrom:
             - configMapRef:
                 name: gateway-service-config
-            - secretRef:
-                name: gateway-service-secret
           ports:
             - containerPort: 8080
