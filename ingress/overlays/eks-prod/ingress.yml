@@ -1,0 +1,23 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: gateway-ingress
+  annotations:
+    alb.ingress.kubernetes.io/scheme: internet-facing         # or internal
+    alb.ingress.kubernetes.io/target-type: ip                 # ip 권장
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTP":80}]'
+    alb.ingress.kubernetes.io/healthcheck-path: /actuator/health
+    # ACM 인증서 직접 지정하려면(옵션): 
+    # alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:ap-northeast-2:XXXX:certificate/XXXX
+spec:
+  ingressClassName: alb-ingress-class 
+  rules:
+      - http:
+          paths:
+            - path: /
+              pathType: Prefix
+              backend:
+                service:
+                  name: gateway-service
+                  port:
+                    number: 8080

@@ -1,0 +1,6 @@
+apiVersion: networking.k8s.io/v1
+kind: IngressClass
+metadata:
+  name: alb-ingress-class         # ← 이 이름을 가진 IngressClass를 정의
+spec:
+  controller: ingress.k8s.aws/alb # ← ALB 컨트롤러(AWS Load Balancer Controller)가 처리
