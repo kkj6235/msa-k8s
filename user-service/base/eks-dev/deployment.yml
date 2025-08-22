@@ -21,7 +21,5 @@ spec:
           envFrom:
             - configMapRef:
                 name: user-service-config
-            - secretRef:
-                name: user-service-secret
           ports:
             - containerPort: 8082

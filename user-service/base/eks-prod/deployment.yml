@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: user-service                # ← 서비스명으로 변경
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: user-service             # ← 라벨도 서비스명과 맞춤
+  template:
+    metadata:
+      labels:
+        app: user-service
+    spec:
+      imagePullSecrets:
+        - name: ecr-secret         
+      containers:
+        - name: user-service        # ← 컨테이너 이름도 통일
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-prod/user-service:55f3753f
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: user-service-config
+          ports:
+            - containerPort: 8082
