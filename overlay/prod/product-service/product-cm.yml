@@ -16,7 +16,7 @@ data:
 
   SERVER_PORT: "8083"
 
-  AUTH_SERVICE_URL: http://auth-service:8081
-  USER_SERVICE_URL: http://user-service:8082
-  PAYMENT_SERVICE_URL: http://payment-service:8084
+  # AUTH_SERVICE_URL: http://auth-service:8081
+  # USER_SERVICE_URL: http://user-service:8082
+  # PAYMENT_SERVICE_URL: http://payment-service:8084
 

@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: auth-prod-deploy
-          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service:9b432f3f
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service:1d5f9051
           ports:
             - containerPort: 8081
           envFrom:

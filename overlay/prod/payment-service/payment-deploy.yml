@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: payment-prod-deploy
-          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/payment-service:caebf9e7
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/payment-service:dccfe717
           ports:
             - containerPort: 8084
           envFrom:

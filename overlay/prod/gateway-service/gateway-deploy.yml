@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: gateway-deploy
-          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/gateway-service:cd0c7535
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/gateway-service:4428d506 
           ports:
             - containerPort: 8080
           envFrom:

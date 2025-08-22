@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: user-prod-deploy
-          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/user-service:f445aa85
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/user-service:1d30ab0d
           ports:
             - containerPort: 8082
           envFrom:

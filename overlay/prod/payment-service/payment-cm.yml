@@ -16,7 +16,7 @@ data:
 
   SERVER_PORT: "8084"
 
-  AUTH_SERVICE_URL: http://auth-service:8081
-  USER_SERVICE_URL: http://user-service:8082
-  PRODUCT_SERVICE_URL: http://product-service:8083
+  AUTH_SERVICE_URL: http://auth-pord-service:8081
+  USER_SERVICE_URL: http://user-prod-service:8082
+  PRODUCT_SERVICE_URL: http://product-prod-service:8083
 

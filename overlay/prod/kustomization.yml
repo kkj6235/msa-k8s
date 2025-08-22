@@ -26,20 +26,20 @@ patches:
 - path: gateway-service/gateway-cm.yml
 - path: gateway-service/gateway-deploy.yml
 - path: gateway-service/gateway-service.yml
-- path: gateway-service/gateway-ingressclass.yml
-- path: gateway-service/gateway-ingress.yml
+#- path: gateway-service/gateway-ingressclass.yml
+#- path: gateway-service/gateway-ingress.yml
 
 
 # 서비스별 이미지 태그 지정 (반드시 Deployment에 적힌 image "name"과 매칭)
 images:
-- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/fbu-auth-service
-  newTag: 9b432f3f
-- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/fbu-user-service
-  newTag: f445aa85
-- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/fbu-product-service
-  newTag: b93ec676
-- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/fbu-payment-service
-  newTag: caebf9e7
-- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/fbu-gateway-service
+- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/auth-service
+  newTag: 1d5f9051
+- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/user-service
+  newTag: 1d30ab0d
+- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/product-service
+  newTag: 0fd8834e
+- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/payment-service
+  newTag: dccfe717
+- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/gateway-service
   newTag: cd0c7535
 

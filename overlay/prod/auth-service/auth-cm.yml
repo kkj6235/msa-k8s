@@ -15,9 +15,9 @@ data:
   SPRING_JPA_PROPERTIES_HIBERNATE_FORMAT_SQL: "true"
   SPRING_JPA_DATABASE_PLATFORM: org.hibernate.dialect.MySQLDialect
 
-  USER_SERVICE_URL: http://user-service:8082
-  PRODUCT_SERVICE_URL: http://product-service:8083
-  PAYMENT_SERVICE_URL: http://payment-service:8084
+  USER_SERVICE_URL: http://user-prod-service:8082
+  PRODUCT_SERVICE_URL: http://product-prod-service:8083
+  PAYMENT_SERVICE_URL: http://payment-prod-service:8084
 
   JWT_ACCESS_SECRET: iDGuH1gTPEAdwr644qWNs7AWwWSi6qiRoHbPbNqdDYgba3XRUZs7Mlw1krzkz0SF4qypIbBCmTqFKOsuNBW9hQ==
   JWT_REFRESH_SECRET: g144djQiICVIPbmW8ZdARDDTwcTDXPFaDyA6Ih1oalEDJmyAuYKbEu84uEua5CKCDU9FHGo5BYRPtLAMaQI3hA==
