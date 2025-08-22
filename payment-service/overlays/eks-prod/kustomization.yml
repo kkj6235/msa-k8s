@@ -1,0 +1,7 @@
+resources:
+- ../../base/eks-prod
+
+namespace: fbu-prod
+
+patches:
+- path: configmap.yml
