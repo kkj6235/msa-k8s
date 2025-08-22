@@ -16,12 +16,10 @@ spec:
         - name: ecr-secret         
       containers:
         - name: product-service        # ← 컨테이너 이름도 통일
-          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/product-service:b93ec676
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-prod/product-service:24fc5e12
           imagePullPolicy: IfNotPresent
           envFrom:
             - configMapRef:
                 name: product-service-config
-            - secretRef:
-                name: product-service-secret
           ports:
             - containerPort: 8083

@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: product-service                # ← 서비스명으로 변경
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: product-service             # ← 라벨도 서비스명과 맞춤
+  template:
+    metadata:
+      labels:
+        app: product-service
+    spec:
+      imagePullSecrets:
+        - name: ecr-secret         
+      containers:
+        - name: product-service        # ← 컨테이너 이름도 통일
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-dev/product-service:b93ec676
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: product-service-config
+          ports:
+            - containerPort: 8083
