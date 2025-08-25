@@ -5,10 +5,10 @@ metadata:
   annotations:
     alb.ingress.kubernetes.io/scheme: internet-facing         # or internal
     alb.ingress.kubernetes.io/target-type: ip                 # ip 권장
-    alb.ingress.kubernetes.io/listen-ports: '[{"HTTP":80}]'
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTP":80,"HTTPS":443}]'
     alb.ingress.kubernetes.io/healthcheck-path: /actuator/health
     # ACM 인증서 직접 지정하려면(옵션): 
-    # alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:ap-northeast-2:XXXX:certificate/XXXX
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:ap-northeast-2:409492321037:certificate/e7b46548-0a60-4a02-8503-f4fbb9054b1d
 spec:
   ingressClassName: alb-ingress-class 
   rules:
