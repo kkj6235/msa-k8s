@@ -19,3 +19,12 @@ data:
   JWT_REFRESH_EXPIRATION: "15552000000"
 
   USER_SERVICE_URL: http://user-service:8082
+
+
+  SPRING_DATASOURCE_URL: jdbc:mysql://oliveyoung-fbu-rds-prod2.cfcskomwutzy.ap-northeast-2.rds.amazonaws.com/oliveyoung_fbu
+  SPRING_DATASOURCE_USERNAME: admin
+  SPRING_DATASOURCE_PASSWORD: qwer1234!
+
+
+  JWT_ACCESS_SECRET: iDGuH1gTPEAdwr644qWNs7AWwWSi6qiRoHbPbNqdDYgba3XRUZs7Mlw1krzkz0SF4qypIbBCmTqFKOsuNBW9hQ==
+  JWT_REFRESH_SECRET: g144djQiICVIPbmW8ZdARDDTwcTDXPFaDyA6Ih1oalEDJmyAuYKbEu84uEua5CKCDU9FHGo5BYRPtLAMaQI3hA==

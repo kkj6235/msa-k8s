@@ -14,3 +14,7 @@ data:
   SPRING_JPA_DATABASE_PLATFORM: org.hibernate.dialect.MySQLDialect
 
   SERVER_PORT: "8082"
+
+  SPRING_DATASOURCE_URL: jdbc:mysql://oliveyoung-fbu-rds-prod2.cfcskomwutzy.ap-northeast-2.rds.amazonaws.com/oliveyoung_fbu
+  SPRING_DATASOURCE_USERNAME: admin
+  SPRING_DATASOURCE_PASSWORD: qwer1234!
