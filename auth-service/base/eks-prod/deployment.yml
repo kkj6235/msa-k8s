@@ -13,7 +13,9 @@ spec:
         app: auth-service
     spec:
       imagePullSecrets:
-        - name: ecr-secret         
+        - name: ecr-secret
+      nodeSelector:
+        eks.amazonaws.com/nodegroup: was-ng         
       containers:
         - name: auth-service        # ← 컨테이너 이름도 통일
           image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-prod/auth-service:efc51a9f
