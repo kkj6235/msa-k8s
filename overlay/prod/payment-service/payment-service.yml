@@ -8,11 +8,12 @@ metadata:
    # service.beta.kubernetes.io/aws-load-balancer-nlb-target-type: ip
    # service.beta.kubernetes.io/aws-load-balancer-scheme: internet-facing
 spec:
-  #type: LoadBalancer
+  type: ExternalName
+  externalName: zt4mb9cbl8.execute-api.ap-northeast-2.amazonaws.com
   ports:
   - name: http
-    port: 8084
+    port: 443
     targetPort: 8084
-  selector:
-    app: payment-prod
+  # selector:
+    # app: payment-prod
 

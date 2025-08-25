@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: test-keda-deploy
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: keda
+  template:
+    metadata:
+      labels:
+        app: keda
+    spec:
+      containers:
+      - name: keda
+        image: nginx:latest
+        ports:
+        - containerPort: 80

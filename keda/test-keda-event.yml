@@ -1,0 +1,21 @@
+apiVersion: keda.sh/v1alpha1
+kind: ScaledJob
+metadata:
+  name: prometheus-scaledjob
+spec:
+  jobTargetRef:                  # 실행할 Job 템플릿
+    template:
+      spec:
+        containers:
+        - name: processor
+          image: myregistry/processor:v1
+  pollingInterval: 30            # 메트릭 수집 주기
+  successfulJobsHistoryLimit: 5  # 성공한 Job 히스토리 보존 수
+  failedJobsHistoryLimit: 5      # 실패한 Job 히스토리 보존 수
+  maxReplicaCount: 100          # 동시 실행 가능한 최대 Job 수
+  triggers:                      # 스케일링 트리거 정의
+  - type: prometheus
+    metadata:
+      serverAddress: http://prometheus.monitoring
+      query: sum(rate(http_requests_total{code=~"^5.*"}[2m]))
+      threshold: "100"

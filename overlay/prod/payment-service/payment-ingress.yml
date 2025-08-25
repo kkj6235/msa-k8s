@@ -1,0 +1,31 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: payment-to-apigw
+  annotations:
+    nginx.ingress.kubernetes.io/backend-protocol: "HTTPS"
+    nginx.ingress.kubernetes.io/proxy-ssl-server-name: "true"
+    nginx.ingress.kubernetes.io/upstream-vhost: "<API_ID>.execute-api.ap-northeast-2.amazonaws.com"
+    nginx.ingress.kubernetes.io/use-regex: "true"
+    nginx.ingress.kubernetes.io/rewrite-target: /prod/payment
+spec:
+  ingressClassName: nginx
+  rules:
+  - http:
+      paths:
+      # 둘 중 쓰는 패스만 남겨도 됨. 둘 다 쓰면 둘 다 API GW로 감.
+      - path: /api/v1/payment(/|$)(.*)     # 단수 사용 시
+        pathType: Prefix
+        backend:
+          service:
+            name: apigw-external
+            port:
+              number: 443
+      - path: /api/v1/payments(/|$)(.*)    # 복수 사용 시
+        pathType: Prefix
+        backend:
+          service:
+            name: apigw-external
+            port:
+              number: 443
+

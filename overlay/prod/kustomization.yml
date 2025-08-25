@@ -26,8 +26,8 @@ patches:
 - path: gateway-service/gateway-cm.yml
 - path: gateway-service/gateway-deploy.yml
 - path: gateway-service/gateway-service.yml
-#- path: gateway-service/gateway-ingressclass.yml
-#- path: gateway-service/gateway-ingress.yml
+- path: gateway-service/gateway-ingressclass.yml
+- path: gateway-service/gateway-ingress.yml
 
 
 # 서비스별 이미지 태그 지정 (반드시 Deployment에 적힌 image "name"과 매칭)

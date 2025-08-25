@@ -28,7 +28,7 @@ data:
   SPRING_CLOUD_GATEWAY_ROUTES_2_PREDICATES_0: Path=/api/v1/products/**
 
   # Payment Service
-  SPRING_CLOUD_GATEWAY_ROUTES_3_ID: payment
-  SPRING_CLOUD_GATEWAY_ROUTES_3_URI: http://payment-prod-service:8084
-  SPRING_CLOUD_GATEWAY_ROUTES_3_PREDICATES_0: Path=/api/v1/payments/**
+  # SPRING_CLOUD_GATEWAY_ROUTES_3_ID: payment
+  # SPRING_CLOUD_GATEWAY_ROUTES_3_URI: http://payment-prod-service:8084
+  # SPRING_CLOUD_GATEWAY_ROUTES_3_PREDICATES_0: Path=/api/v1/payments/**
 

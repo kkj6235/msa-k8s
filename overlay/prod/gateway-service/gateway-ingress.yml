@@ -40,13 +40,13 @@ spec:
             name: product-prod-service
             port:
               number: 8083
-      - path: /api/v1/payments/*
+      - path: /api/v1/payments
         pathType: Prefix
         backend:
           service:
             name: payment-prod-service
             port:
-              number: 8084
+              number: 443
 
 
 
