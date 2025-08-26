@@ -10,4 +10,4 @@ kind: Kustomization
 images:
 - name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-prod/gateway-service
   newName: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-prod/gateway-service
-  newTag: 9cefde35
+  newTag: 513b562e
