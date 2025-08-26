@@ -21,3 +21,9 @@ data:
   SPRING_DATASOURCE_URL: jdbc:mysql://prod-aurora-cluster-seoul.cluster-cfcskomwutzy.ap-northeast-2.rds.amazonaws.com/oliveyoung_fbu
   SPRING_DATASOURCE_USERNAME: admin
   SPRING_DATASOURCE_PASSWORD: qwer1234!
+
+  OTEL_EXPORTER_OTLP_ENDPOINT: "http://opentelemetry-opentelemetry-collector.monitoring:4318"
+  OTEL_SERVICE_NAME: "payment-service"
+  OTEL_TRACES_EXPORTER: "console,otlp"
+  OTEL_EXPORTER_OTLP_PROTOCOL: "http/protobuf"
+  OTEL_METRICS_EXPORTER: "none"

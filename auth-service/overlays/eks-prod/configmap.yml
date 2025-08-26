@@ -28,3 +28,9 @@ data:
 
   JWT_ACCESS_SECRET: iDGuH1gTPEAdwr644qWNs7AWwWSi6qiRoHbPbNqdDYgba3XRUZs7Mlw1krzkz0SF4qypIbBCmTqFKOsuNBW9hQ==
   JWT_REFRESH_SECRET: g144djQiICVIPbmW8ZdARDDTwcTDXPFaDyA6Ih1oalEDJmyAuYKbEu84uEua5CKCDU9FHGo5BYRPtLAMaQI3hA==
+
+  OTEL_EXPORTER_OTLP_ENDPOINT: "http://opentelemetry-opentelemetry-collector.monitoring:4318"
+  OTEL_SERVICE_NAME: "auth-service"
+  OTEL_TRACES_EXPORTER: "console,otlp"
+  OTEL_EXPORTER_OTLP_PROTOCOL: "http/protobuf"
+  OTEL_METRICS_EXPORTER: "none"
