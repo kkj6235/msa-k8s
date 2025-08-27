@@ -23,3 +23,27 @@ spec:
                 name: product-service-config
           ports:
             - containerPort: 8083
+          startupProbe:
+            httpGet:
+              path: /actuator/health/liveness
+              port: 8083
+            # 초기 부팅 여유 (예: 최대 3분까지 대기)
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            failureThreshold: 18
+            
+          livenessProbe:
+            httpGet:
+              path: /actuator/health/liveness
+              port: 8083
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 3
+
+          readinessProbe:
+            httpGet:
+              path: /actuator/health/readiness
+              port: 8083
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 3

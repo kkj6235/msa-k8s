@@ -14,3 +14,10 @@ data:
   SPRING_JPA_DATABASE_PLATFORM: org.hibernate.dialect.MySQLDialect
 
   SERVER_PORT: "8082"
+
+  SPRING_DATASOURCE_URL: jdbc:mysql://prod-aurora-cluster-seoul.cluster-cfcskomwutzy.ap-northeast-2.rds.amazonaws.com/oliveyoung_fbu
+  SPRING_DATASOURCE_USERNAME: admin
+  SPRING_DATASOURCE_PASSWORD: qwer1234!
+
+  MANAGEMENT_ENDPOINT_HEALTH_PROBES_ENABLED: "true"
+  MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE: "health,info"
