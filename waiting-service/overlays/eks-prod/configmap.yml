@@ -1,0 +1,41 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: waiting-service-config
+data:
+  SPRING_APPLICATION_NAME: waiting-service
+
+  SPRING_DATASOURCE_DRIVER_CLASS_NAME: com.mysql.cj.jdbc.Driver
+  
+  SPRING_JPA_DATABASE: mysql
+  SPRING_JPA_SHOW_SQL: "true"
+  SPRING_JPA_HIBERNATE_DDL_AUTO: update
+  SPRING_JPA_PROPERTIES_HIBERNATE_FORMAT_SQL: "true"
+  SPRING_JPA_DATABASE_PLATFORM: org.hibernate.dialect.MySQLDialect
+
+  SERVER_PORT: "8000"
+
+  JWT_ACCESS_EXPIRATION: "5184000000"
+  JWT_REFRESH_EXPIRATION: "15552000000"
+
+
+
+  SPRING_DATASOURCE_URL: jdbc:mysql://prod-aurora-cluster-seoul.cluster-cfcskomwutzy.ap-northeast-2.rds.amazonaws.com/oliveyoung_fbu
+  SPRING_DATASOURCE_USERNAME: admin
+  SPRING_DATASOURCE_PASSWORD: qwer1234!
+
+
+  JWT_ACCESS_SECRET: iDGuH1gTPEAdwr644qWNs7AWwWSi6qiRoHbPbNqdDYgba3XRUZs7Mlw1krzkz0SF4qypIbBCmTqFKOsuNBW9hQ==
+  JWT_REFRESH_SECRET: g144djQiICVIPbmW8ZdARDDTwcTDXPFaDyA6Ih1oalEDJmyAuYKbEu84uEua5CKCDU9FHGo5BYRPtLAMaQI3hA==
+
+  OTEL_EXPORTER_OTLP_ENDPOINT: "http://opentelemetry-opentelemetry-collector.monitoring:4318"
+  OTEL_SERVICE_NAME: "waiting-service"
+  OTEL_TRACES_EXPORTER: "console,otlp"
+  OTEL_EXPORTER_OTLP_PROTOCOL: "http/protobuf"
+  OTEL_METRICS_EXPORTER: "otlp"
+
+
+  OTEL_INSTRUMENTATION_JVM_METRICS_ENABLED: "true"
+  OTEL_INSTRUMENTATION_MICROMETER_ENABLED: "true"
+  OTEL_INSTRUMENTATION_TOMCAT_ENABLED: "true"
+  OTEL_INSTRUMENTATION_LOGBACK_APPENDER_ENABLED: "true"

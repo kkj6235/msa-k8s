@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: waiting-service                # ← 서비스명으로 변경
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: waiting-service             # ← 라벨도 서비스명과 맞춤
+  template:
+    metadata:
+      labels:
+        app: waiting-service
+    spec:
+      imagePullSecrets:
+        - name: ecr-secret
+      nodeSelector:
+        eks.amazonaws.com/nodegroup: waiting-ng         
+      containers:
+        - name: waiting-service        # ← 컨테이너 이름도 통일
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-prod/waiting-service:6fe1d92c
+          envFrom:
+            - configMapRef:
+                name: waiting-service-config
+          ports:
+            - containerPort: 8000
