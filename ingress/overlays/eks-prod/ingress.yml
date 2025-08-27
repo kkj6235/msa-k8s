@@ -12,12 +12,20 @@ metadata:
 spec:
   ingressClassName: alb-ingress-class 
   rules:
-      - http:
-          paths:
-            - path: /
-              pathType: Prefix
-              backend:
-                service:
-                  name: gateway-service
-                  port:
-                    number: 8080
+  - host: api.oliveyoungfbu.store   # 👈 rules 배열 안에 들어감
+    http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: gateway-service
+            port:
+              number: 8080
+      - path: /queue
+        pathType: Prefix
+        backend:
+          service:
+            name: waiting-service
+            port:
+              number: 8000
