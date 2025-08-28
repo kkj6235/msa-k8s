@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: kafka-consumer-config
+data:
+
+
+
+# OTEL_EXPORTER_OTLP_ENDPOINT: "http://opentelemetry-collector.monitoring.svc.cluster.local:4318" 이것만 apply
+
+  JWT_ACCESS_SECRET: iDGuH1gTPEAdwr644qWNs7AWwWSi6qiRoHbPbNqdDYgba3XRUZs7Mlw1krzkz0SF4qypIbBCmTqFKOsuNBW9hQ==
+  JWT_REFRESH_SECRET: g144djQiICVIPbmW8ZdARDDTwcTDXPFaDyA6Ih1oalEDJmyAuYKbEu84uEua5CKCDU9FHGo5BYRPtLAMaQI3hA==
+
+  # OTEL_EXPORTER_OTLP_ENDPOINT: "http://opentelemetry-opentelemetry-collector.monitoring:4318"
+  OTEL_EXPORTER_OTLP_ENDPOINT: "http://opentelemetry-collector.monitoring.svc.cluster.local:4318"
+  OTEL_SERVICE_NAME: "kafka-consumer"
+  OTEL_TRACES_EXPORTER: "otlp"
+  OTEL_EXPORTER_OTLP_PROTOCOL: "http/protobuf"
+  OTEL_METRICS_EXPORTER: "otlp"
+
+
+  OTEL_INSTRUMENTATION_JVM_METRICS_ENABLED: "true"
+  OTEL_INSTRUMENTATION_MICROMETER_ENABLED: "true"
+  OTEL_INSTRUMENTATION_TOMCAT_ENABLED: "true"
+  OTEL_INSTRUMENTATION_LOGBACK_APPENDER_ENABLED: "true"

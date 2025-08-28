@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kafka-consumer                # ← 서비스명으로 변경
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: kafka-consumer             # ← 라벨도 서비스명과 맞춤
+  template:
+    metadata:
+      labels:
+        app: kafka-consumer
+    spec:
+      imagePullSecrets:
+        - name: ecr-secret
+      nodeSelector:
+        eks.amazonaws.com/nodegroup: was-ng         
+      containers:
+        - name: kafka-consumer        # ← 컨테이너 이름도 통일
+          image: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-prod/kafka-consumer:9a05d753
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: kafka-consumer-config

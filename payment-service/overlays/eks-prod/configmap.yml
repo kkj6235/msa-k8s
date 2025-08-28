@@ -24,6 +24,6 @@ data:
 
   OTEL_EXPORTER_OTLP_ENDPOINT: "http://opentelemetry-opentelemetry-collector.monitoring:4318"
   OTEL_SERVICE_NAME: "payment-service"
-  OTEL_TRACES_EXPORTER: "console,otlp"
+  OTEL_TRACES_EXPORTER: "otlp"
   OTEL_EXPORTER_OTLP_PROTOCOL: "http/protobuf"
   OTEL_METRICS_EXPORTER: "none"
