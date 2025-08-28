@@ -5,3 +5,8 @@ namespace: fbu-prod
 
 patches:
 - path: configmap.yml
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+images:
+- name: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-prod/kafka-consumer
+  newTag: cbf5788f
